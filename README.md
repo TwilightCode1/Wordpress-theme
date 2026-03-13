@@ -13,7 +13,6 @@ Tema respectă structura minimă obligatorie: `style.css` și `index.php`, și i
 - `comments.php` – afișarea comentariilor  
 - `functions.php` – încărcarea stilurilor și funcționalități suplimentare  
 
----
 
 ## Instrucțiuni pentru rularea proiectului
 
@@ -23,7 +22,6 @@ Tema respectă structura minimă obligatorie: `style.css` și `index.php`, și i
 4. Mergi la **Appearance → Themes** și activează tema **Tema Mea**.  
 5. Poți crea postări sau pagini pentru a testa tema.  
 
----
 
 ## Documentație succintă pentru temă
 
@@ -37,7 +35,6 @@ Tema respectă structura minimă obligatorie: `style.css` și `index.php`, și i
 - `comments.php` – afișează comentariile  
 - `functions.php` – încarcă stilurile și poate extinde funcționalități  
 
----
 
 ### Exemple de utilizare a temei
 
